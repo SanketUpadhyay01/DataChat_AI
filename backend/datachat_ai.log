@@ -1,0 +1,190 @@
+2025-09-18 11:18:25,083 - root - INFO - lifespan:50 - DataChat AI Backend starting up...
+2025-09-18 11:18:25,091 - root - INFO - lifespan:51 - Environment: development
+2025-09-18 11:18:25,092 - root - INFO - lifespan:52 - Azure Synapse Server: cocacola-synapse-new-ondemand.sql.azuresynapse.net
+2025-09-18 11:18:25,092 - root - INFO - lifespan:53 - Azure OpenAI Endpoint: https://openai-cocacola-new.openai.azure.com/
+2025-09-18 11:18:35,322 - services.session_service - INFO - _init_db:27 - Initializing session database
+2025-09-18 11:18:35,356 - services.session_service - INFO - __init__:23 - SessionManager initialized with database: datachat_sessions.db
+2025-09-18 11:18:37,456 - core.database - INFO - _build_connection_string:48 - Azure Synapse connection string built
+2025-09-18 11:18:48,815 - core.database - INFO - _ensure_connection:56 - Connected to Azure Synapse successfully
+2025-09-18 11:18:48,815 - core.database - INFO - __init__:33 - SynapseConnectionManager initialized
+2025-09-18 11:20:30,570 - root - INFO - lifespan:50 - DataChat AI Backend starting up...
+2025-09-18 11:20:30,571 - root - INFO - lifespan:51 - Environment: development
+2025-09-18 11:20:30,571 - root - INFO - lifespan:52 - Azure Synapse Server: cocacola-synapse-new-ondemand.sql.azuresynapse.net
+2025-09-18 11:20:30,571 - root - INFO - lifespan:53 - Azure OpenAI Endpoint: https://openai-cocacola-new.openai.azure.com/
+2025-09-18 11:20:37,608 - services.session_service - INFO - _init_db:27 - Initializing session database
+2025-09-18 11:20:37,624 - services.session_service - INFO - __init__:23 - SessionManager initialized with database: datachat_sessions.db
+2025-09-18 11:20:39,716 - core.database - INFO - _build_connection_string:48 - Azure Synapse connection string built
+2025-09-18 11:20:46,172 - core.database - INFO - _ensure_connection:56 - Connected to Azure Synapse successfully
+2025-09-18 11:20:46,172 - core.database - INFO - __init__:33 - SynapseConnectionManager initialized
+2025-09-18 11:22:19,861 - services.session_service - INFO - create_session:69 - New session created: e8a40511-5039-4a9e-b9a9-15e6dadec6a5
+2025-09-18 11:22:21,935 - services.agent_service - INFO - __init__:61 - Initializing Context-Aware Azure Synapse Agent
+2025-09-18 11:22:21,935 - core.database - INFO - get_schema_info:113 - Retrieving database schema information
+2025-09-18 11:22:29,310 - core.database - INFO - get_schema_info:151 - Database schema information retrieved successfully
+2025-09-18 11:22:41,665 - services.agent_service - INFO - __init__:82 - Context-Aware Azure Synapse Agent initialized successfully
+2025-09-18 11:22:41,665 - api.routes - INFO - process_query:61 - Processing query: what are mizan grocery llc last 5 orders...
+2025-09-18 11:22:41,682 - services.agent_service - INFO - process_query:883 - Processing user query: what are mizan grocery llc last 5 orders...
+2025-09-18 11:22:41,715 - services.agent_service - INFO - _validate_query:148 - Validating user query: what are mizan grocery llc last 5 orders...
+2025-09-18 11:22:42,568 - httpx - INFO - _send_single_request:1025 - HTTP Request: POST https://openai-cocacola-new.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-12-01-preview "HTTP/1.1 200 OK"
+2025-09-18 11:22:42,597 - services.agent_service - INFO - _validate_query:167 - Query validation result: Valid
+2025-09-18 11:22:42,614 - services.agent_service - INFO - _analyze_query:200 - Analyzing query for context: what are mizan grocery llc last 5 orders...
+2025-09-18 11:22:42,614 - services.agent_service - INFO - _generate_sql:241 - Generating SQL for: what are mizan grocery llc last 5 orders...
+2025-09-18 11:22:43,358 - httpx - INFO - _send_single_request:1025 - HTTP Request: POST https://openai-cocacola-new.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-12-01-preview "HTTP/1.1 200 OK"
+2025-09-18 11:22:43,366 - services.agent_service - INFO - _generate_sql:291 - SQL generated successfully: SELECT TOP 5 
+    OrderDate, 
+    CustomerID, 
+    CustomerName, 
+    ProductID, 
+    ProductName, 
+...
+2025-09-18 11:22:43,366 - services.agent_service - INFO - _execute_sql:364 - Executing SQL query on Azure Synapse
+2025-09-18 11:22:43,366 - core.database - INFO - execute_query:81 - Executing query: SELECT TOP 5 
+    OrderDate, 
+    CustomerID, 
+    CustomerName, 
+    ProductID, 
+    ProductName, 
+...
+2025-09-18 11:22:45,620 - core.database - INFO - execute_query:89 - Query executed successfully. Returned 5 rows
+2025-09-18 11:22:45,627 - services.agent_service - INFO - _execute_sql:372 - SQL execution successful, returned 5 rows
+2025-09-18 11:22:45,628 - services.agent_service - INFO - _generate_response:390 - Generating professional response with data insights
+2025-09-18 11:22:45,661 - services.agent_service - INFO - _generate_response:452 - Generated professional response with insights for 5 records
+2025-09-18 11:22:45,661 - services.agent_service - INFO - _analyze_for_visualization:566 - Analyzing data for visualization recommendations
+2025-09-18 11:22:47,344 - httpx - INFO - _send_single_request:1025 - HTTP Request: POST https://openai-cocacola-new.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-12-01-preview "HTTP/1.1 200 OK"
+2025-09-18 11:22:47,344 - services.agent_service - INFO - _analyze_for_visualization:623 - No visualization recommended for this data
+2025-09-18 11:22:47,344 - services.agent_service - INFO - _decide_to_generate_chart:661 - Decision: Skip chart generation.
+2025-09-18 11:22:47,360 - services.agent_service - INFO - _generate_followup_questions:725 - Generating follow-up questions
+2025-09-18 11:22:48,586 - httpx - INFO - _send_single_request:1025 - HTTP Request: POST https://openai-cocacola-new.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-12-01-preview "HTTP/1.1 200 OK"
+2025-09-18 11:22:48,591 - services.agent_service - INFO - _generate_followup_questions:801 - Generated 3 follow-up questions
+2025-09-18 11:22:48,593 - services.agent_service - INFO - process_query:919 - Query processed successfully. Results: 5 rows
+2025-09-18 11:22:48,642 - api.routes - INFO - process_query:98 - Query processed successfully. Results: 5 rows
+2025-09-18 11:23:15,369 - api.routes - INFO - process_query:61 - Processing query: Can you create a bar chart showing the sales volume of the last 5 orders by product name for MIZAN G...
+2025-09-18 11:23:15,384 - services.agent_service - INFO - process_query:883 - Processing user query: Can you create a bar chart showing the sales volume of the last 5 orders by product name for MIZAN G...
+2025-09-18 11:23:15,388 - services.agent_service - INFO - _validate_query:148 - Validating user query: Can you create a bar chart showing the sales volum...
+2025-09-18 11:23:16,135 - httpx - INFO - _send_single_request:1025 - HTTP Request: POST https://openai-cocacola-new.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-12-01-preview "HTTP/1.1 200 OK"
+2025-09-18 11:23:16,135 - services.agent_service - INFO - _validate_query:167 - Query validation result: Valid
+2025-09-18 11:23:16,135 - services.agent_service - INFO - _analyze_query:200 - Analyzing query for context: Can you create a bar chart showing the sales volum...
+2025-09-18 11:23:16,540 - httpx - INFO - _send_single_request:1025 - HTTP Request: POST https://openai-cocacola-new.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-12-01-preview "HTTP/1.1 200 OK"
+2025-09-18 11:23:16,544 - services.agent_service - INFO - _analyze_query:223 - Context detection result: Needs context
+2025-09-18 11:23:16,545 - services.agent_service - INFO - _generate_sql:241 - Generating SQL for: Can you create a bar chart showing the sales volum...
+2025-09-18 11:23:17,250 - httpx - INFO - _send_single_request:1025 - HTTP Request: POST https://openai-cocacola-new.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-12-01-preview "HTTP/1.1 200 OK"
+2025-09-18 11:23:17,250 - services.agent_service - INFO - _generate_sql:291 - SQL generated successfully: SELECT TOP 5 
+    ProductName, 
+    SalesVolume
+FROM dbo.sales_data
+WHERE CustomerName = 'MIZAN GROC...
+2025-09-18 11:23:17,250 - services.agent_service - INFO - _execute_sql:364 - Executing SQL query on Azure Synapse
+2025-09-18 11:23:17,250 - core.database - INFO - execute_query:81 - Executing query: SELECT TOP 5 
+    ProductName, 
+    SalesVolume
+FROM dbo.sales_data
+WHERE CustomerName = 'MIZAN GROC...
+2025-09-18 11:23:19,902 - core.database - INFO - execute_query:89 - Query executed successfully. Returned 5 rows
+2025-09-18 11:23:19,914 - services.agent_service - INFO - _execute_sql:372 - SQL execution successful, returned 5 rows
+2025-09-18 11:23:19,915 - services.agent_service - INFO - _generate_response:390 - Generating professional response with data insights
+2025-09-18 11:23:19,915 - services.agent_service - INFO - _generate_response:452 - Generated professional response with insights for 5 records
+2025-09-18 11:23:19,915 - services.agent_service - INFO - _analyze_for_visualization:566 - Analyzing data for visualization recommendations
+2025-09-18 11:23:19,915 - services.agent_service - INFO - _decide_to_generate_chart:658 - Decision: Generate chart for request: Can you create a bar chart showing the sales volume of the last 5 orders by product name for MIZAN GROCERY LLC?
+2025-09-18 11:23:19,915 - services.agent_service - INFO - _generate_chart:686 - Generating chart code for: Can you create a bar chart showing the sales volum... (Recommended type: )
+2025-09-18 11:23:23,078 - httpx - INFO - _send_single_request:1025 - HTTP Request: POST https://openai-cocacola-new.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-12-01-preview "HTTP/1.1 200 OK"
+2025-09-18 11:23:23,078 - services.agent_service - INFO - _generate_chart:710 - Chart code generated successfully: import pandas as pd
+import matplotlib.pyplot as plt
+
+fig, ax = plt.subplots(figsize=(12, 8), facecol...
+2025-09-18 11:23:23,078 - services.agent_service - INFO - _generate_followup_questions:725 - Generating follow-up questions
+2025-09-18 11:23:24,427 - httpx - INFO - _send_single_request:1025 - HTTP Request: POST https://openai-cocacola-new.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-12-01-preview "HTTP/1.1 200 OK"
+2025-09-18 11:23:24,427 - services.agent_service - INFO - _generate_followup_questions:801 - Generated 3 follow-up questions
+2025-09-18 11:23:24,427 - services.agent_service - INFO - process_query:919 - Query processed successfully. Results: 5 rows
+2025-09-18 11:23:24,477 - api.routes - INFO - process_query:98 - Query processed successfully. Results: 5 rows
+2025-09-18 11:37:32,881 - root - INFO - lifespan:50 - DataChat AI Backend starting up...
+2025-09-18 11:37:32,882 - root - INFO - lifespan:51 - Environment: development
+2025-09-18 11:37:32,882 - root - INFO - lifespan:52 - Azure Synapse Server: cocacola-synapse-new-ondemand.sql.azuresynapse.net
+2025-09-18 11:37:32,882 - root - INFO - lifespan:53 - Azure OpenAI Endpoint: https://openai-cocacola-new.openai.azure.com/
+2025-09-18 11:37:36,958 - services.session_service - INFO - _init_db:27 - Initializing session database
+2025-09-18 11:37:36,975 - services.session_service - INFO - __init__:23 - SessionManager initialized with database: datachat_sessions.db
+2025-09-18 11:37:39,071 - core.database - INFO - _build_connection_string:48 - Azure Synapse connection string built
+2025-09-18 11:37:42,179 - core.database - INFO - _ensure_connection:56 - Connected to Azure Synapse successfully
+2025-09-18 11:37:42,179 - core.database - INFO - __init__:33 - SynapseConnectionManager initialized
+2025-09-18 11:38:09,482 - services.session_service - INFO - create_session:69 - New session created: c2f124f6-b569-4b2d-963d-bb0388ac023b
+2025-09-18 11:38:11,565 - services.agent_service - INFO - __init__:61 - Initializing Context-Aware Azure Synapse Agent
+2025-09-18 11:38:11,566 - core.database - INFO - get_schema_info:113 - Retrieving database schema information
+2025-09-18 11:38:13,209 - core.database - INFO - get_schema_info:151 - Database schema information retrieved successfully
+2025-09-18 11:38:20,170 - services.agent_service - INFO - __init__:82 - Context-Aware Azure Synapse Agent initialized successfully
+2025-09-18 11:38:20,176 - api.routes - INFO - process_query:61 - Processing query: what are mizan grocery llc last 5 orders...
+2025-09-18 11:38:20,196 - services.agent_service - INFO - process_query:883 - Processing user query: what are mizan grocery llc last 5 orders...
+2025-09-18 11:38:20,209 - services.agent_service - INFO - _validate_query:148 - Validating user query: what are mizan grocery llc last 5 orders...
+2025-09-18 11:38:22,052 - httpx - INFO - _send_single_request:1025 - HTTP Request: POST https://openai-cocacola-new.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-12-01-preview "HTTP/1.1 200 OK"
+2025-09-18 11:38:22,093 - services.agent_service - INFO - _validate_query:167 - Query validation result: Valid
+2025-09-18 11:38:22,100 - services.agent_service - INFO - _analyze_query:200 - Analyzing query for context: what are mizan grocery llc last 5 orders...
+2025-09-18 11:38:22,103 - services.agent_service - INFO - _generate_sql:241 - Generating SQL for: what are mizan grocery llc last 5 orders...
+2025-09-18 11:38:23,353 - httpx - INFO - _send_single_request:1025 - HTTP Request: POST https://openai-cocacola-new.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-12-01-preview "HTTP/1.1 200 OK"
+2025-09-18 11:38:23,358 - services.agent_service - INFO - _generate_sql:291 - SQL generated successfully: SELECT TOP 5 
+    OrderDate, 
+    CustomerID, 
+    CustomerName, 
+    ProductID, 
+    ProductName, 
+...
+2025-09-18 11:38:23,360 - services.agent_service - INFO - _execute_sql:364 - Executing SQL query on Azure Synapse
+2025-09-18 11:38:23,360 - core.database - INFO - execute_query:81 - Executing query: SELECT TOP 5 
+    OrderDate, 
+    CustomerID, 
+    CustomerName, 
+    ProductID, 
+    ProductName, 
+...
+2025-09-18 11:38:24,864 - core.database - INFO - execute_query:89 - Query executed successfully. Returned 5 rows
+2025-09-18 11:38:24,865 - services.agent_service - INFO - _execute_sql:372 - SQL execution successful, returned 5 rows
+2025-09-18 11:38:24,867 - services.agent_service - INFO - _generate_response:390 - Generating professional response with data insights
+2025-09-18 11:38:24,874 - services.agent_service - INFO - _generate_response:452 - Generated professional response with insights for 5 records
+2025-09-18 11:38:24,876 - services.agent_service - INFO - _analyze_for_visualization:566 - Analyzing data for visualization recommendations
+2025-09-18 11:38:25,691 - httpx - INFO - _send_single_request:1025 - HTTP Request: POST https://openai-cocacola-new.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-12-01-preview "HTTP/1.1 200 OK"
+2025-09-18 11:38:25,695 - services.agent_service - INFO - _analyze_for_visualization:621 - Visualization recommended: BAR CHART - "Would you like to visualize this with a bar chart showing the sales volume for each of the last 5 orders? This can help identify which products or order sources contributed the most to recent sales."
+2025-09-18 11:38:25,696 - services.agent_service - INFO - _decide_to_generate_chart:661 - Decision: Skip chart generation.
+2025-09-18 11:38:25,698 - services.agent_service - INFO - _generate_followup_questions:725 - Generating follow-up questions
+2025-09-18 11:38:27,012 - httpx - INFO - _send_single_request:1025 - HTTP Request: POST https://openai-cocacola-new.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-12-01-preview "HTTP/1.1 200 OK"
+2025-09-18 11:38:27,014 - services.agent_service - INFO - _generate_followup_questions:801 - Generated 3 follow-up questions
+2025-09-18 11:38:27,015 - services.agent_service - INFO - process_query:919 - Query processed successfully. Results: 5 rows
+2025-09-18 11:38:27,078 - services.session_service - INFO - update_session_name:88 - Session c2f124f6-b569-4b2d-963d-bb0388ac023b renamed to: what are mizan grocery llc last 5 orders
+2025-09-18 11:38:27,079 - api.routes - INFO - process_query:93 - Updated session name for first message: what are mizan grocery llc last 5 orders
+2025-09-18 11:38:27,079 - api.routes - INFO - process_query:109 - Query processed successfully. Results: 5 rows
+2025-09-18 11:38:29,170 - services.session_service - INFO - update_session_name:88 - Session c2f124f6-b569-4b2d-963d-bb0388ac023b renamed to: what are mizan grocery llc last 5 orders
+2025-09-18 11:40:51,025 - api.routes - INFO - process_query:61 - Processing query: Would you like to visualize this with a bar chart showing the sales volume for each of the last 5 or...
+2025-09-18 11:40:51,053 - services.agent_service - INFO - process_query:883 - Processing user query: Would you like to visualize this with a bar chart showing the sales volume for each of the last 5 or...
+2025-09-18 11:40:51,058 - services.agent_service - INFO - _validate_query:148 - Validating user query: Would you like to visualize this with a bar chart ...
+2025-09-18 11:40:51,618 - httpx - INFO - _send_single_request:1025 - HTTP Request: POST https://openai-cocacola-new.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-12-01-preview "HTTP/1.1 200 OK"
+2025-09-18 11:40:51,621 - services.agent_service - INFO - _validate_query:167 - Query validation result: Valid
+2025-09-18 11:40:51,622 - services.agent_service - INFO - _analyze_query:200 - Analyzing query for context: Would you like to visualize this with a bar chart ...
+2025-09-18 11:40:51,962 - httpx - INFO - _send_single_request:1025 - HTTP Request: POST https://openai-cocacola-new.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-12-01-preview "HTTP/1.1 200 OK"
+2025-09-18 11:40:51,964 - services.agent_service - INFO - _analyze_query:223 - Context detection result: Needs context
+2025-09-18 11:40:51,966 - services.agent_service - INFO - _generate_sql:241 - Generating SQL for: Would you like to visualize this with a bar chart ...
+2025-09-18 11:40:52,545 - httpx - INFO - _send_single_request:1025 - HTTP Request: POST https://openai-cocacola-new.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-12-01-preview "HTTP/1.1 200 OK"
+2025-09-18 11:40:52,548 - services.agent_service - INFO - _generate_sql:291 - SQL generated successfully: SELECT TOP 5 
+    ProductName, 
+    OrderSource, 
+    SalesVolume
+FROM dbo.sales_data
+WHERE Customer...
+2025-09-18 11:40:52,549 - services.agent_service - INFO - _execute_sql:364 - Executing SQL query on Azure Synapse
+2025-09-18 11:40:52,550 - core.database - INFO - execute_query:81 - Executing query: SELECT TOP 5 
+    ProductName, 
+    OrderSource, 
+    SalesVolume
+FROM dbo.sales_data
+WHERE Customer...
+2025-09-18 11:40:55,564 - core.database - INFO - execute_query:89 - Query executed successfully. Returned 5 rows
+2025-09-18 11:40:55,564 - services.agent_service - INFO - _execute_sql:372 - SQL execution successful, returned 5 rows
+2025-09-18 11:40:55,567 - services.agent_service - INFO - _generate_response:390 - Generating professional response with data insights
+2025-09-18 11:40:55,577 - services.agent_service - INFO - _generate_response:452 - Generated professional response with insights for 5 records
+2025-09-18 11:40:55,579 - services.agent_service - INFO - _analyze_for_visualization:566 - Analyzing data for visualization recommendations
+2025-09-18 11:40:55,581 - services.agent_service - INFO - _decide_to_generate_chart:658 - Decision: Generate chart for request: Would you like to visualize this with a bar chart showing the sales volume for each of the last 5 orders? This can help identify which products or order sources contributed the most to recent sales.?
+2025-09-18 11:40:55,584 - services.agent_service - INFO - _generate_chart:686 - Generating chart code for: Would you like to visualize this with a bar chart ... (Recommended type: )
+2025-09-18 11:40:57,777 - httpx - INFO - _send_single_request:1025 - HTTP Request: POST https://openai-cocacola-new.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-12-01-preview "HTTP/1.1 200 OK"
+2025-09-18 11:40:57,780 - services.agent_service - INFO - _generate_chart:710 - Chart code generated successfully: import pandas as pd
+import matplotlib.pyplot as plt
+
+fig, ax = plt.subplots(figsize=(12, 8), facecol...
+2025-09-18 11:40:57,782 - services.agent_service - INFO - _generate_followup_questions:725 - Generating follow-up questions
+2025-09-18 11:40:58,647 - httpx - INFO - _send_single_request:1025 - HTTP Request: POST https://openai-cocacola-new.openai.azure.com/openai/deployments/gpt-4o/chat/completions?api-version=2024-12-01-preview "HTTP/1.1 200 OK"
+2025-09-18 11:40:58,650 - services.agent_service - INFO - _generate_followup_questions:801 - Generated 3 follow-up questions
+2025-09-18 11:40:58,651 - services.agent_service - INFO - process_query:919 - Query processed successfully. Results: 5 rows
+2025-09-18 11:40:58,697 - api.routes - INFO - process_query:109 - Query processed successfully. Results: 5 rows
